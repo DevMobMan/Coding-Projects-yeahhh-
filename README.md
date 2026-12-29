@@ -6,3 +6,4 @@ Temperature Blackbox Saver: https://wokwi.com/projects/480094672560283649
 Physics Volleyball game: https://wokwi.com/projects/482454387414708225
 Faulty Wire Sim: https://wokwi.com/projects/484149667615099905
 Website: https://sites.google.com/view/devmobmansstuff/home
+HTML practice: https://unrivaled-naiad-d7dccb.netlify.app/
